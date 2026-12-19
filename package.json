@@ -14,7 +14,7 @@
     "deploy": "npm run build && wrangler deploy"
   },
   "dependencies": {
-    "@cloudflare/workers-utils": "^0.38.0",
+    "@cloudflare/workers-utils": "^0.67.0",
     "npm-check-updates": "^23.1.0",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
